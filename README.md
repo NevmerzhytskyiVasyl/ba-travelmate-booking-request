@@ -1,4 +1,4 @@
-# Travel Mate Web Site Landing Page 111
+# Travel Mate Web Site Landing Page
 
 Welcome to the Travel Mate landing page project!
 
